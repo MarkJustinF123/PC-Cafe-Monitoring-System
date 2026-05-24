@@ -1,0 +1,6 @@
+requests
+scikit-learn
+psutil
+python-dotenv
+ping3
+firebase-admin
